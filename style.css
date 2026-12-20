@@ -4116,4 +4116,82 @@ html, body {
   }
 }
 
+/* ==========================================
+   MOBILE NAVIGATION - PROMINENT CTA BUTTONS
+   ========================================== */
+
+@media (max-width: 600px) {
+
+  .floating-nav-btn {
+    position: absolute !important;
+    left: 50% !important;
+    right: auto !important;
+    bottom: max(18px, env(safe-area-inset-bottom)) !important;
+
+    transform: translateX(-50%);
+
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+
+    min-width: 180px;
+    min-height: 58px;
+
+    padding: 9px 24px !important;
+
+    background: #ffffff !important;
+    color: #892244 !important;
+
+    border: 2px solid #ffffff !important;
+    border-radius: 18px !important;
+
+    font-family: var(--font-sans);
+    font-size: 1rem !important;
+    font-weight: 700 !important;
+
+    box-shadow:
+      0 6px 20px rgba(137, 34, 68, 0.28),
+      0 0 0 3px rgba(255, 255, 255, 0.25);
+
+    z-index: 100 !important;
+
+    animation: mobileNavPulse 2s ease-in-out infinite;
+  }
+
+  .floating-nav-btn .nav-main {
+    font-size: 1rem;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  .floating-nav-btn .nav-hint {
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    opacity: 0.75;
+  }
+
+  .floating-nav-btn:active {
+    transform: translateX(-50%) scale(0.95);
+  }
+
+  .floating-nav-btn.nav-prev {
+    left: 50% !important;
+    right: auto !important;
+    bottom: max(18px, env(safe-area-inset-bottom)) !important;
+  }
+
+}
+
+@keyframes mobileNavPulse {
+  0%, 100% {
+    box-shadow: 0 6px 20px rgba(137, 34, 68, 0.25);
+  }
+
+  50% {
+    box-shadow: 0 8px 26px rgba(137, 34, 68, 0.42);
+  }
+}
 
